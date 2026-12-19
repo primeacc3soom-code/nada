@@ -1,0 +1,669 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For Nada 💗</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --pink: #ff4f91;
+  --light: #ff9fc5;
+  --bg: #09090f;
+  --card: #15151f;
+}
+
+body {
+  background: var(--bg);
+  color: white;
+  font-family: Cairo, sans-serif;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  width: 350px;
+  height: 350px;
+  background: #ff398522;
+  filter: blur(100px);
+  top: -100px;
+  right: -100px;
+  z-index: -1;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  width: 300px;
+  height: 300px;
+  background: #9b42ff18;
+  filter: blur(100px);
+  bottom: -100px;
+  left: -100px;
+  z-index: -1;
+}
+
+.container {
+  width: min(680px, 92%);
+  margin: auto;
+  padding: 25px 0 60px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ffffff12;
+  padding-bottom: 20px;
+}
+
+.logo {
+  font-weight: 900;
+  color: var(--pink);
+  letter-spacing: 1px;
+  font-size: 20px;
+}
+
+.status {
+  color: #ff9fc5;
+  font-size: 12px;
+  background: #ff4f9115;
+  border: 1px solid #ff4f9140;
+  border-radius: 30px;
+  padding: 6px 12px;
+}
+
+.hero {
+  text-align: center;
+  padding: 75px 10px 55px;
+}
+
+.hero-label {
+  display: inline-block;
+  border: 1px solid #ff4f9150;
+  background: #ff4f9115;
+  color: var(--light);
+  border-radius: 50px;
+  padding: 7px 16px;
+  font-size: 12px;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 9vw, 65px);
+  line-height: 1.4;
+  font-weight: 900;
+}
+
+.hero h1 span {
+  color: var(--pink);
+  text-shadow: 0 0 30px #ff4f9160;
+}
+
+.hero p {
+  color: #a6a6b4;
+  font-size: 15px;
+  line-height: 2;
+  margin: 15px 0 25px;
+}
+
+.heart-big {
+  font-size: 65px;
+  display: block;
+  margin-bottom: 15px;
+  animation: heartbeat 1.5s infinite;
+  filter: drop-shadow(0 0 20px #ff4f9180);
+}
+
+@keyframes heartbeat {
+  50% {transform: scale(1.15);}
+}
+
+.btn {
+  border: 0;
+  background: linear-gradient(110deg,#ff4f91,#c13cff);
+  padding: 14px 28px;
+  color: white;
+  font-family: inherit;
+  font-weight: 800;
+  font-size: 15px;
+  border-radius: 14px;
+  cursor: pointer;
+  box-shadow: 0 5px 30px #ff4f9130;
+  transition: .3s;
+}
+
+.btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 35px #ff4f9160;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.section {
+  margin-top: 25px;
+}
+
+.section-head {
+  margin-bottom: 15px;
+}
+
+.section-head small {
+  color: var(--pink);
+  font-weight: 800;
+  letter-spacing: 2px;
+  font-size: 11px;
+}
+
+.section-head h2 {
+  font-size: 24px;
+  margin-top: 5px;
+}
+
+.card {
+  background: linear-gradient(145deg,#191923,#111119);
+  border: 1px solid #ffffff12;
+  border-radius: 22px;
+  padding: 24px;
+  margin-bottom: 15px;
+  box-shadow: 0 15px 35px #00000030;
+  transition: .3s;
+}
+
+.card:hover {
+  border-color: #ff4f9150;
+  transform: translateY(-3px);
+}
+
+.card p {
+  color: #c5c5d0;
+  line-height: 2.2;
+  font-size: 15px;
+}
+
+.card h3 {
+  color: var(--light);
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+.number {
+  color: var(--pink);
+  font-size: 12px;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.music-card {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+}
+
+.album {
+  min-width: 65px;
+  height: 65px;
+  border-radius: 16px;
+  background: linear-gradient(135deg,#ff4f91,#8739ce);
+  display: grid;
+  place-items: center;
+  font-size: 30px;
+  box-shadow: 0 0 25px #ff4f9130;
+}
+
+.music-info {
+  flex: 1;
+  text-align: right;
+}
+
+.music-info h3 {
+  margin: 0;
+  color: white;
+}
+
+.music-info p {
+  font-size: 12px;
+  color: #999;
+}
+
+.music-info a {
+  color: var(--light);
+  text-decoration: none;
+  font-size: 12px;
+  display: inline-block;
+  margin-top: 7px;
+}
+
+.music-line {
+  height: 4px;
+  background: #333340;
+  border-radius: 10px;
+  margin-top: 15px;
+  overflow: hidden;
+}
+
+.music-line div {
+  width: 65%;
+  height: 100%;
+  background: var(--pink);
+  border-radius: 10px;
+}
+
+.quote {
+  border-right: 3px solid var(--pink);
+  padding-right: 15px;
+  color: #ffb3d0 !important;
+}
+
+.envelope-area {
+  text-align: center;
+  padding: 35px 10px;
+}
+
+.envelope {
+  font-size: 90px;
+  cursor: pointer;
+  display: inline-block;
+  transition: .4s;
+  filter: drop-shadow(0 0 20px #ff4f9150);
+  animation: float 2.5s ease-in-out infinite;
+}
+
+.envelope:hover {
+  transform: scale(1.15) rotate(-8deg);
+}
+
+@keyframes float {
+  50% { transform: translateY(-12px); }
+}
+
+.letter {
+  background: #fff0f6;
+  color: #351426;
+  padding: 27px;
+  border-radius: 20px;
+  text-align: right;
+  animation: reveal .8s ease;
+  margin-top: 20px;
+  box-shadow: 0 10px 50px #ff4f9125;
+}
+
+@keyframes reveal {
+  from {opacity: 0;transform: translateY(25px);}
+  to {opacity: 1;transform: translateY(0);}
+}
+
+.letter h2 {
+  color: #d42d72;
+  margin-bottom: 15px;
+}
+
+.letter p {
+  line-height: 2.3;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 20px 0;
+}
+
+.tag {
+  padding: 8px 13px;
+  background: #ff4f9115;
+  border: 1px solid #ff4f9140;
+  border-radius: 30px;
+  color: #ff9fc5;
+  font-size: 12px;
+}
+
+.footer {
+  text-align: center;
+  padding: 55px 0 15px;
+  color: #888895;
+  font-size: 12px;
+}
+
+.footer strong {
+  display: block;
+  font-size: 22px;
+  color: var(--pink);
+  margin-bottom: 10px;
+}
+
+.floating {
+  position: fixed;
+  bottom: -30px;
+  pointer-events: none;
+  animation: rise 7s linear forwards;
+  z-index: 5;
+}
+
+@keyframes rise {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header class="topbar">
+  <div class="logo">N + ❤️</div>
+  <div class="status">● MADE WITH LOVE</div>
+</header>
+
+<div id="intro">
+
+<section class="hero">
+  <div class="hero-label">A LITTLE SOMETHING FOR YOU</div>
+
+  <span class="heart-big">💗</span>
+
+  <h1>HEY <span>NADA</span>!</h1>
+
+  <p>
+    مش كل يوم بنلاقي شخص بيصير جزء من تفاصيلنا...
+    وإنتِ صرتِ أجمل تفصيل بحياتي.
+  </p>
+
+  <button class="btn" onclick="begin()">
+    OPEN YOUR SURPRISE ✨
+  </button>
+</section>
+
+</div>
+
+
+<main id="main" class="hidden">
+
+<section class="hero" style="padding:40px 5px 25px">
+  <div class="hero-label">OUR LITTLE STORY ♡</div>
+  <h1>4 MONTHS<br><span>WITH YOU.</span></h1>
+  <p>
+    أربع شهور من الحكي والضحك والزعل والرضا...
+    ولسا بدي كثير شهور معك.
+  </p>
+</section>
+
+
+<section class="section">
+  <div class="section-head">
+    <small>01 / MY FEELINGS</small>
+    <h2>اسمعيني شوي يا ندى.</h2>
+  </div>
+
+  <div class="card">
+    <p>
+      ندى، بدي أحكيلك شغلة من قلبي، ويمكن هاي الرسالة
+      أحسن طريقة أقدر أوصلك فيها كل اللي جواي.
+      أنا بحبك، وبحب وجودك بحياتي، وبحب كل لحظة
+      بتجمعني فيكي، حتى أبسط التفاصيل اللي يمكن
+      إنتِ ما بتعطيها أهمية.
+    </p>
+  </div>
+
+  <div class="card">
+    <div class="number">01 — ALWAYS YOU</div>
+    <h3>حتى لما نتمشكل...</h3>
+    <p>
+      بعرف إنه مش كل يوم رح يكون مثالي، ورح نختلف
+      ونعاند بعض ومرات نزعل، بس أنا مش بدي علاقة
+      ما فيها مشاكل، أنا بدي علاقة نعرف نرجع فيها
+      لبعض مهما صار. بدي أضل أحكي معك وأسمعك
+      وأشاركك يومي، حتى لو كنا قبل شوي متضايقين.
+    </p>
+  </div>
+
+  <div class="card">
+    <div class="number">02 — A LITTLE HONESTY</div>
+    <h3>وبالنسبة لزعلي...</h3>
+    <p>
+      آه يا ندى، إنتِ زعلتيني بالموضوع اللي صار،
+      ومش رح أحكيلك إنه عادي وأنا مش حاسس هيك.
+      بس بنفس الوقت بدي تعرفي إنه زعلي منك
+      ما يعني إني ما بدي إياكي أو إني بدي أبعد.
+      أنا بس بدي منك تفهمي شو أثر فيي.
+      وبدي أسمعك كمان وأفهم شعورك.
+      <br><br>
+      طز بزعلي قدام زعلك، بس كمان ما بدي
+      زعلنا يضل بينا. بدي نرضي بعض ونحكي
+      ونحل كل إشي سوا، لأنه إنتِ بتهميني.
+    </p>
+  </div>
+
+  <div class="card">
+    <div class="number">03 — MY CHOICE</div>
+    <h3>أنا بدي أكمل معك.</h3>
+    <p>
+      بدي أكون الشخص اللي تحكيله كل إشي،
+      اللي تضحكي معه، واللي تفضفضيله لما
+      الدنيا تضايقك. بدي نعمل ذكريات أكثر،
+      ونعيش أيام أحلى، ونتعلم من كل موقف.
+      مش بوعدك أكون مثالي، بس بوعدك إني
+      أحاول وأهتم وأعطي علاقتنا حقها.
+      <br><br>
+      أنا مش متمسك بأربع شهور وبس،
+      أنا متمسك فيكي إنتِ وبكل اللي ممكن
+      نعيشه لقدام.
+    </p>
+  </div>
+
+  <div class="card">
+    <p class="quote">
+      "مش مهم نختلف كم مرة، المهم نضل نختار
+      نحكي ونفهم بعض وما نترك إيد بعض."
+    </p>
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="section-head">
+    <small>02 / OUR SOUNDTRACK</small>
+    <h2>أغاني صارت تشبهك 🎧</h2>
+  </div>
+
+  <div class="card music-card">
+    <div class="album">🎵</div>
+    <div class="music-info">
+      <h3>James Dean</h3>
+      <p>That one reminds me of you.</p>
+      <a href="https://www.youtube.com/results?search_query=James+Dean+song" target="_blank">
+        FIND OUR SONG ↗
+      </a>
+      <div class="music-line"><div></div></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <p>
+      في أغاني لما أسمعها بتذكرني فيكي بدون ما
+      أكون قاصد، وأغنية James Dean من أكثر الأغاني
+      اللي صار إلها إحساس خاص عندي بسببك.
+      <br><br>
+      بحس إنه في أغاني صارت إلها ملامحك،
+      وصار كل لحن حلو يذكرني فيكي.
+      يمكن إنتِ ما بتعرفي قديش هالتفاصيل
+      الصغيرة بتعنيلي.
+    </p>
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="section-head">
+    <small>03 / THE LITTLE THINGS</small>
+    <h2>أشياء بحبها فيكي 💘</h2>
+  </div>
+
+  <div class="card">
+    <p>
+      لو أقعد أعد الأشياء اللي بحبها فيكي
+      ما رح أخلص، بس خليني أحكيلك عن كم شغلة...
+    </p>
+
+    <div class="tags">
+      <span class="tag">ضحكتك ♡</span>
+      <span class="tag">عيونك 👀</span>
+      <span class="tag">شعرك 🎀</span>
+      <span class="tag">وجهك 🥹</span>
+      <span class="tag">صوتك</span>
+      <span class="tag">حركاتك</span>
+      <span class="tag">شخصيتك</span>
+      <span class="tag">تفاصيلك</span>
+      <span class="tag">روحك</span>
+    </div>
+
+    <p>
+      وكل إشي فيكي حتى اللي ما خطر ببالي أكتبه...
+      بحبه لأنه منك وإلك.
+    </p>
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="section-head">
+    <small>04 / ONE LAST THING</small>
+    <h2>في إشي مخبّيلك إياه 💌</h2>
+  </div>
+
+  <div class="card envelope-area">
+    <div class="envelope" onclick="revealLetter()">💌</div>
+    <p style="color:#aaa;margin:15px 0">
+      اضغطي على الظرف يا ندى...
+    </p>
+
+    <div id="lastLetter" class="letter hidden">
+
+      <h2>إلى ندى، أجمل بنوتة ❤️</h2>
+
+      <p>
+        بحب ضحكتك، وبحب لما تضحكي من قلبك،
+        وبحب كيف ضحكتك بتقدر تغير يومي كله.
+        بحب عيونك، وبحب نظراتك وتفاصيلهم،
+        وبحب شعرك ووجهك وكل ملامحك.
+      </p>
+
+      <p>
+        بحب صوتك، وبحب حكيك حتى لو كان عن
+        أتفه موضوع بالدنيا، وبحب لما تحكيلي
+        عن يومك، ولما تفضفضيلي، ولما تكوني
+        مبسوطة وتحكيلي شو صار معك.
+      </p>
+
+      <p>
+        بحب عفويتك، وحركاتك، وطريقتك،
+        وحتى الأشياء الصغيرة اللي بتعمليها
+        بدون ما تنتبهي إلها.
+      </p>
+
+      <p>
+        بحب كل تفصيل فيكي يا ندى،
+        مش بس شكلك، بحب روحك وشخصيتك
+        وكل إشي بخليكي إنتِ.
+        ولو طلبوا مني أختار أحلى إشي بحياتي،
+        رح أختار اللحظات اللي كنت فيها معك.
+      </p>
+
+      <p>
+        وبدي تعرفي إنه مهما صار بينا،
+        أنا بدي نظل نحكي ونفهم بعض،
+        وما نخلي موقف ينسينا كل الحلو اللي بينا.
+        إنتِ مش شخص عادي بالنسبة إلي،
+        وإنتِ بتستاهلي تعرفي قديش مكانتك كبيرة بقلبي.
+      </p>
+
+      <h2 style="text-align:center;margin-top:25px">
+        I LOVE YOU, NADA. ❤️
+      </h2>
+
+      <p style="text-align:center">
+        أربع شهور من أجمل الأشياء،
+        وإن شاء الله لسا في عمر كامل من الذكريات.
+      </p>
+
+      <p style="text-align:center;font-weight:900">
+        من شخص بحبك وبده يكمل معك. ♡
+      </p>
+
+    </div>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <strong>YOU & ME. ALWAYS. ♡</strong>
+  MADE WITH LOVE, JUST FOR NADA.
+  <p style="margin-top:15px">4 MONTHS DOWN, MORE TO GO. 💗</p>
+</footer>
+
+</main>
+</div>
+
+<script>
+
+function begin() {
+  document.getElementById("intro").classList.add("hidden");
+  document.getElementById("main").classList.remove("hidden");
+  window.scrollTo({top:0,behavior:"smooth"});
+  burst();
+}
+
+function revealLetter() {
+  const letter = document.getElementById("lastLetter");
+  letter.classList.remove("hidden");
+
+  setTimeout(() => {
+    letter.scrollIntoView({
+      behavior:"smooth",
+      block:"center"
+    });
+  },100);
+
+  burst();
+}
+
+function burst() {
+  for(let i=0;i<20;i++) {
+    setTimeout(createHeart,i*100);
+  }
+}
+
+function createHeart() {
+  const h=document.createElement("div");
+  h.className="floating";
+  h.innerHTML=["💗","💕","♡","✨","❤️"][Math.floor(Math.random()*5)];
+  h.style.left=Math.random()*100+"vw";
+  h.style.fontSize=(15+Math.random()*20)+"px";
+  document.body.appendChild(h);
+  setTimeout(()=>h.remove(),7000);
+}
+
+setInterval(createHeart,900);
+
+</script>
+
+</body>
+</html>
